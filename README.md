@@ -2,6 +2,10 @@
 
 # Laravel Rust PWA Service Worker
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-pwa-service-worker?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-pwa-service-worker/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-pwa-service-worker/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-pwa-service-worker/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-pwa-service-worker?style=flat-square)](LICENSE.md)
+
 A service worker for [Laravel for Rust](https://laravel.com/rust) PWAs, served at `/sw.js`:
 
 - the cache version follows the Vite build manifest hash, so each asset rebuild busts the cache without editing the worker;
