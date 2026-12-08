@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-pwa-service-worker"
+name = "jeffersongoncalves-laravel-rust-pwa-service-worker"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Service worker for Laravel for Rust PWAs: build-hash cache versio
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-pwa-service-worker"
 keywords = ["laravel", "pwa", "service-worker", "offline", "cache"]
+
+[lib]
+name = "laravel_rust_pwa_service_worker"
 
 [dependencies]
 hex = "0.4"

@@ -22,7 +22,7 @@ Rust port of [jeffersongoncalves/laravel-pwa-service-worker](https://github.com/
 
 ```toml
 [dependencies]
-laravel-rust-pwa-service-worker = "0.2"
+jeffersongoncalves-laravel-rust-pwa-service-worker = "0.2"
 ```
 
 ```rust
