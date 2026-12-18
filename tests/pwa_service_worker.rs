@@ -42,14 +42,8 @@ fn version_tracks_the_build_manifest() {
 }
 
 fn app(env: &[(&str, &str)]) -> Application {
-    let mut vars = Env::default();
-    vars.set(
-        env.iter()
-            .map(|(k, v)| ((*k).to_owned(), (*v).to_owned()))
-            .collect(),
-    );
     Application::configure()
-        .replace_env(vars)
+        .replace_env(Env::from_iter(env.iter().copied()))
         .with_providers(|providers| {
             providers.add(PwaServiceWorkerServiceProvider);
         })
